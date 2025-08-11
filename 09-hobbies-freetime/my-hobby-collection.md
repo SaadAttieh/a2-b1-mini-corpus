@@ -1,0 +1,9 @@
+# My Hobby Collection
+
+For the past ten years, I have been collecting vintage postcards from around the world, and it has become one of my most treasured hobbies. My collection now contains over eight hundred postcards from more than sixty different countries. Each postcard tells a story about a place, a time period, or the person who sent it many years ago.
+
+I started this hobby quite by accident when I found a box of old postcards at a garage sale. The woman selling them told me they belonged to her grandmother, who had traveled extensively in the 1940s and 1950s. I bought the entire box for just five dollars, and when I got home and looked through them, I was fascinated by the beautiful images and handwritten messages from decades past.
+
+My favorite postcards are the ones that show famous landmarks from the early 1900s. I have cards featuring the Eiffel Tower, the Statue of Liberty, and Big Ben as they looked over a century ago. Some postcards show places that no longer exist or have changed dramatically. I also love reading the personal messages written on the back - short notes from people on vacation writing to their families back home.
+
+I spend several hours each month organizing my collection and researching the history behind particularly interesting cards. I keep them sorted by country and decade in special albums that protect them from damage. Occasionally, I attend postcard collector meetings where I can trade duplicates with other enthusiasts and learn about new finds. This hobby has taught me so much about history, geography, and different cultures from around the world.

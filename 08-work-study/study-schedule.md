@@ -1,0 +1,9 @@
+# Study Schedule
+
+Creating a good study schedule has been essential for my success at university. At the beginning of each semester, I sit down with my course syllabuses and plan out all my assignments, exams, and project deadlines. This helps me manage my time effectively and avoid the stress of leaving everything until the last minute.
+
+My daily study routine starts at seven o'clock in the morning. I wake up early because I find that my brain works better in the morning hours when I am fresh and focused. After breakfast, I spend two hours reviewing my notes from the previous day's classes and reading assigned chapters in my textbooks. I always study in the same quiet corner of the library where I can concentrate without distractions.
+
+In the afternoons, I attend my scheduled classes and take careful notes on everything the professors teach. After classes, I usually spend one hour in the computer lab working on programming assignments or research projects. I find it helpful to do this work immediately while the information is still clear in my mind. If I have any questions, I can ask my classmates or visit the professor during office hours.
+
+Evenings are reserved for reviewing what I learned during the day and preparing for the next day's classes. I spend about ninety minutes reading ahead in my textbooks and making summary notes of the important concepts. On weekends, I dedicate more time to working on major assignments and projects that require deeper research and analysis. Having this structured schedule helps me stay organized and ensures that I am always prepared for my classes and exams.

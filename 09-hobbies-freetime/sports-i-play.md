@@ -1,0 +1,9 @@
+# Sports I Play
+
+I have always been an active person who enjoys playing different sports throughout the year. Physical activity helps me stay healthy, relieves stress from work, and gives me opportunities to socialize with other people who share similar interests. Currently, I regularly participate in three different sports depending on the season and weather conditions.
+
+My main sport is tennis, which I play twice a week at the local tennis club. I joined the club three years ago as a beginner and have been taking lessons with a professional instructor ever since. Tennis is a challenging sport that requires good coordination, quick reflexes, and strategic thinking. I particularly enjoy playing doubles matches with my friends because the teamwork aspect makes the game even more fun and exciting.
+
+During the winter months when it is too cold to play tennis outdoors, I switch to swimming at the community center pool. Swimming is excellent exercise that works all the muscles in your body without putting stress on your joints. I usually swim laps for thirty to forty minutes, three times per week. The pool also offers water aerobics classes that I sometimes join when I want a different type of workout.
+
+In the spring and fall, I love to go hiking in the mountains near my city. Hiking is not exactly a competitive sport, but it provides wonderful exercise and allows me to enjoy nature and beautiful scenery. I usually hike with a group of friends, and we explore different trails each weekend. Sometimes we pack a lunch and make a whole day of it, stopping at scenic viewpoints to rest and take photographs of the landscape.
